@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <ASB.ModName>Adaptive Storage Buildings</ASB.ModName>
+  <ASB.ConfigureTitle>設定: {0}</ASB.ConfigureTitle>
+  <ASB.EnableStorage>収納を有効にする</ASB.EnableStorage>
+  <ASB.StacksPerCell>セルあたりのスタック: {0}</ASB.StacksPerCell>
+  <ASB.TotalCapacity>総容量: {0} スタック</ASB.TotalCapacity>
+  <ASB.StorageFilter>収納フィルター</ASB.StorageFilter>
+  <ASB.Cancel>キャンセル</ASB.Cancel>
+  <ASB.Accept>承認</ASB.Accept>
+  <ASB.Reset>リセット</ASB.Reset>
+  <ASB.FilterMod>Mod: {0}</ASB.FilterMod>
+  <ASB.FilterCategory>カテゴリ: {0}</ASB.FilterCategory>
+  <ASB.FilterAll>すべて</ASB.FilterAll>
+  <ASB.ResetAll>すべてリセット</ASB.ResetAll>
+  <ASB.NoBuildingsFound>建物が見つかりません</ASB.NoBuildingsFound>
+  <ASB.UnknownMod>不明なMod</ASB.UnknownMod>
+  <ASB.StorageStacks>収納: {0} スタック/セル</ASB.StorageStacks>
+  <ASB.ResetAllConfirm>すべての建物設定を元の状態にリセットしますか？</ASB.ResetAllConfirm>
+</LanguageData>

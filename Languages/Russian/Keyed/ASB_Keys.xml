@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <ASB.ModName>Adaptive Storage Buildings</ASB.ModName>
+  <ASB.ConfigureTitle>Настройка: {0}</ASB.ConfigureTitle>
+  <ASB.EnableStorage>Включить хранилище</ASB.EnableStorage>
+  <ASB.StacksPerCell>Стаков на клетку: {0}</ASB.StacksPerCell>
+  <ASB.TotalCapacity>Общая вместимость: {0} стаков</ASB.TotalCapacity>
+  <ASB.StorageFilter>Фильтр хранилища</ASB.StorageFilter>
+  <ASB.Cancel>Отмена</ASB.Cancel>
+  <ASB.Accept>Принять</ASB.Accept>
+  <ASB.Reset>Сбросить</ASB.Reset>
+  <ASB.FilterMod>Мод: {0}</ASB.FilterMod>
+  <ASB.FilterCategory>Категория: {0}</ASB.FilterCategory>
+  <ASB.FilterAll>Все</ASB.FilterAll>
+  <ASB.ResetAll>Сбросить всё</ASB.ResetAll>
+  <ASB.NoBuildingsFound>Здания не найдены</ASB.NoBuildingsFound>
+  <ASB.UnknownMod>Неизвестный мод</ASB.UnknownMod>
+  <ASB.StorageStacks>Хранилище: {0} стаков/клетка</ASB.StorageStacks>
+  <ASB.ResetAllConfirm>Сбросить все настройки зданий к исходному состоянию?</ASB.ResetAllConfirm>
+</LanguageData>

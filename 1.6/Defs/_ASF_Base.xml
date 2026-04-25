@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef Name="ASBBuildingStorageBase" ParentName="FurnitureBase" Abstract="True">
+    <thingClass>AdaptiveStorage.ThingClass</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <pathCost>50</pathCost>
+    <surfaceType>Item</surfaceType>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>3</maxItemsInCell>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <paintable>true</paintable>
+      <storageGroupTag>Shelf</storageGroupTag>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <modExtensions>
+      <li Class="AdaptiveStorage.Extension">
+        <labelFormat>Default</labelFormat>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

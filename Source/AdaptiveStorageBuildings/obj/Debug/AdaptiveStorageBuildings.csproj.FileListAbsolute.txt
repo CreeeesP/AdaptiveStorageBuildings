@@ -1,0 +1,26 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\1.6\Assemblies\ASFFurnitureExtensions.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\1.6\Assemblies\ASFFurnitureExtensions.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\Source\ASFFurnitureExtensions\obj\Debug\Adaptive.8C0887DB.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\Source\ASFFurnitureExtensions\obj\Debug\ASFFurnitureExtensions.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\ASF-Furniture-Extension\Source\ASFFurnitureExtensions\obj\Debug\ASFFurnitureExtensions.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\ASFFurnitureExtensions\obj\Debug\Adaptive.8C0887DB.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\1.6\Assemblies\AdaptiveStorageBuildings.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\1.6\Assemblies\AdaptiveStorageBuildings.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\ASFFurnitureExtensions\obj\Debug\AdaptiveStorageBuildings.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\1.6\Assemblies\AdaptiveStorageBuildings.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\1.6\Assemblies\AdaptiveStorageBuildings.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\Source\AdaptiveStorageBuildings\obj\Debug\Adaptive.8C0887DB.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Adaptive Storage Buildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\AdaptiveStorageBuildings\obj\Debug\Adaptive.8C0887DB.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\AdaptiveStorageBuildings\Source\AdaptiveStorageBuildings\obj\Debug\AdaptiveStorageBuildings.pdb

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <ASB.ModName>Adaptive Storage Buildings</ASB.ModName>
+  <ASB.ConfigureTitle>Configurar: {0}</ASB.ConfigureTitle>
+  <ASB.EnableStorage>Activar almacenamiento</ASB.EnableStorage>
+  <ASB.StacksPerCell>Pilas por celda: {0}</ASB.StacksPerCell>
+  <ASB.TotalCapacity>Capacidad total: {0} pilas</ASB.TotalCapacity>
+  <ASB.StorageFilter>Filtro de almacenamiento</ASB.StorageFilter>
+  <ASB.Cancel>Cancelar</ASB.Cancel>
+  <ASB.Accept>Aceptar</ASB.Accept>
+  <ASB.Reset>Restablecer</ASB.Reset>
+  <ASB.FilterMod>Mod: {0}</ASB.FilterMod>
+  <ASB.FilterCategory>Categoría: {0}</ASB.FilterCategory>
+  <ASB.FilterAll>Todo</ASB.FilterAll>
+  <ASB.ResetAll>Restablecer todo</ASB.ResetAll>
+  <ASB.NoBuildingsFound>No se encontraron edificios</ASB.NoBuildingsFound>
+  <ASB.UnknownMod>Mod desconocido</ASB.UnknownMod>
+  <ASB.StorageStacks>Almacenamiento: {0} pilas/celda</ASB.StorageStacks>
+  <ASB.ResetAllConfirm>¿Restablecer todos los ajustes de edificios a su estado original?</ASB.ResetAllConfirm>
+</LanguageData>

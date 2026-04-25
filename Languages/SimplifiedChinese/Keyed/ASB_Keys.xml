@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <ASB.ModName>Adaptive Storage Buildings</ASB.ModName>
+  <ASB.ConfigureTitle>配置: {0}</ASB.ConfigureTitle>
+  <ASB.EnableStorage>启用存储</ASB.EnableStorage>
+  <ASB.StacksPerCell>每格堆数: {0}</ASB.StacksPerCell>
+  <ASB.TotalCapacity>总容量: {0} 堆</ASB.TotalCapacity>
+  <ASB.StorageFilter>存储过滤器</ASB.StorageFilter>
+  <ASB.Cancel>取消</ASB.Cancel>
+  <ASB.Accept>确认</ASB.Accept>
+  <ASB.Reset>重置</ASB.Reset>
+  <ASB.FilterMod>模组: {0}</ASB.FilterMod>
+  <ASB.FilterCategory>类别: {0}</ASB.FilterCategory>
+  <ASB.FilterAll>全部</ASB.FilterAll>
+  <ASB.ResetAll>全部重置</ASB.ResetAll>
+  <ASB.NoBuildingsFound>未找到建筑</ASB.NoBuildingsFound>
+  <ASB.UnknownMod>未知模组</ASB.UnknownMod>
+  <ASB.StorageStacks>存储: {0} 堆/格</ASB.StorageStacks>
+  <ASB.ResetAllConfirm>将所有建筑设置重置为原始状态？</ASB.ResetAllConfirm>
+</LanguageData>
